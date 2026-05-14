@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Santhe Ledger</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="customers">Customers</string>
+    <string name="today">Today</string>
+
+    <!-- Home -->
+    <string name="total_outstanding_dues">Total Outstanding Dues</string>
+    <string name="sold_today">Credit Today</string>
+    <string name="payments_today">Payments Today</string>
+    <string name="search_customers">Search customers…</string>
+    <string name="all_customers">All Customers</string>
+    <string name="no_customers_yet">No customers yet.\nTap + to add a transaction.</string>
+    <string name="add_transaction">+ Add Transaction</string>
+
+    <!-- Add Transaction -->
+    <string name="step_1_customer">① Customer</string>
+    <string name="step_2_amount">② Amount</string>
+    <string name="select_customer">Select Customer</string>
+    <string name="search_or_add_customer">Search or add customer…</string>
+    <string name="add_new_customer">+ Add New Customer</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="phone_optional">Phone (optional)</string>
+    <string name="create_and_continue">Create &amp; Continue →</string>
+    <string name="change">Change</string>
+    <string name="credit_udari">Credit (Udari)</string>
+    <string name="payment">Payment</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="customer">Customer</string>
+    <string name="transaction_saved">Transaction saved!</string>
+
+    <!-- Customer Detail -->
+    <string name="customer_details">Customer Details</string>
+    <string name="net_balance">Net Balance</string>
+    <string name="send_whatsapp_reminder">Send WhatsApp Reminder</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="no_transactions_yet">No transactions yet.</string>
+
+    <!-- Today Summary -->
+    <string name="todays_summary">Today\'s Summary</string>
+    <string name="credit_given_today">Credit Given Today (Udari)</string>
+    <string name="payments_received_today">Payments Received Today</string>
+
+    <!-- Formats -->
+    <string name="rupee_format">₹%.0f</string>
+    <string name="rupee_format_decimal">₹%.2f</string>
+</resources>
